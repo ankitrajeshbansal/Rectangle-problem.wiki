@@ -4,38 +4,13 @@ Example
 
 Input:
 A random set of rectangles placed next to each other, from left to right, on the same baseline.
-
-
-
-
-
-
-
-
-
-
-
-
-
+![input](https://github.com/ankitrajeshbansal/Rectangle-problem/blob/master/images/1.PNG) 
 
 Output:
 Output the minimum number of vertically stacked rectangles that represent the same area and resulting shape as described by the input rectangles.
+![output](https://github.com/ankitrajeshbansal/Rectangle-problem/blob/master/images/2.PNG)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Using C#, create a ASP.NET Web Forms application that will:
+Using C#, create an ASP.NET Web Forms application that will:
 
 •	Allow the user to specify the number of input rectangles (between 3 and 30).
 •	Generate the requested number of input rectangles (with random widths and heights) and write them to a text file (human readable).
